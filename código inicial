@@ -1,0 +1,42 @@
+#Mini jogo de charadas
+
+def main():
+    
+    print('Olá!')
+    print('Seja bem-vindo')
+    print ('Esse é um mini jogo de charadas.\n')
+    
+    while true:
+        # Charada 1 
+        charada_1 = input('O que é, o que é? \n Cai em pé e corre deitada:').lower()print()
+        
+        if charada_1 == 'chuva':
+             print('Parabéns! Isso mesmo!\n') 
+            else:
+                print('Não foi dessa vez')
+                
+                # Charada 2 
+                print('Bora pra próxima!\n')
+                
+                charada_2 = input('O que é, o que é? \n Sempre está no céu, mas só aparece durante a noite?').lower()print()
+                
+                if charada_2 == 'Lua'
+                print('Parabéns! Caraca, você é bom!\n')
+                else: 
+                    print('Não foi dessa vez :( Você chegou perto, tente novamente!\n')continue
+                
+                # Charada 3
+                print('Só mais uma charada e você vence, vamos lá!\n')
+                print('O que é, o que é?')
+                print('É sua, mas também pode ser de outra pessoa?')
+                print('Todo mundo tem e as vezes, sente falta.')
+                
+                if charada_3 in ('mae', 'mãe'):
+                    print('Parabéns, Você acertou todas as charadas!')
+                    print('Você é campeão!:)')break
+                else:
+                    print('Não foi dessa vez:( Você quase ganhou, tente novamente!\n')
+                    
+                    print('\nObrigada por jogar!')
+
+  
